@@ -5,7 +5,7 @@
 <p align="center">
   <b>A lightweight terminal UI for monitoring and diagnosing Linux systems.</b><br>
   It shows what is happening, explains what it likely means, and tells you how to check.<br>
-  <a href="https://gelluithor.github.io/tirnix/">gelluithor.github.io/tirnix</a>
+  <a href="https://gelluithor.dev/tirnix/">gelluithor.dev/tirnix</a>
 </p>
 
 <p align="center">
@@ -358,6 +358,14 @@ demo GIF can be re-recorded with [`docs/demo/record.sh`](docs/demo).
 Contributions are welcome – please run the checks above before opening a
 pull request. The code layout is described in
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Support
+
+Tirnix is free. If it is useful to you, you can support its development with Bitcoin:
+
+```text
+bc1qz9mavyjmezm4ea58qvsqgsz64d0f86x980cx2x
+```
 
 ## License
 
