@@ -89,10 +89,7 @@ pub fn should_include(m: &Mount, include_network: bool) -> bool {
     // Container runtimes mask parts of /proc and /sys with tmpfs mounts and
     // give /dev its own tmpfs; none of these hold user data.
     let under = |p: &str| m.mount_point == p || m.mount_point.starts_with(&format!("{p}/"));
-    if under("/proc") || under("/sys") || (m.mount_point == "/dev" && m.fstype == "tmpfs") {
-        return false;
-    }
-    true
+    !(under("/proc") || under("/sys") || (m.mount_point == "/dev" && m.fstype == "tmpfs"))
 }
 
 /// Space and inode figures for one mount point.
