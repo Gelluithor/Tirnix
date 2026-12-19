@@ -12,6 +12,7 @@
   <a href="https://github.com/Gelluithor/Tirnix/actions/workflows/ci.yml"><img src="https://github.com/Gelluithor/Tirnix/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/platform-Linux-informational" alt="Linux">
   <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License: GPL-3.0-or-later">
+  <a href="#support"><img src="https://img.shields.io/badge/support-Bitcoin-f7931a?logo=bitcoin&logoColor=white" alt="Support with Bitcoin"></a>
 </p>
 
 <p align="center">
@@ -361,7 +362,7 @@ pull request. The code layout is described in
 
 ## Support
 
-Tirnix is free. If it is useful to you, you can support its development with Bitcoin:
+<img src="https://gelluithor.dev/assets/bitcoin.svg" alt="" width="20" height="20" align="top"> Tirnix is free. If it is useful to you, you can support its development with Bitcoin:
 
 ```text
 bc1qz9mavyjmezm4ea58qvsqgsz64d0f86x980cx2x
