@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- Updated `serde_json` (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659) and `rustix` (RUSTSEC-2026-0486).
+
 ## [0.2.0] - 2026-10-23
 
 Tirnix 0.2.0 makes the diagnostics answer the next question you would ask:

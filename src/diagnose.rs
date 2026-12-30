@@ -487,7 +487,7 @@ fn fill_estimate(trend: &VecDeque<(i64, u64)>, avail_now: u64) -> Option<(f64, f
         return None;
     }
     let rate = (a0 - a1) as f64 / (t1 - t0) as f64;
-    (rate > 0.0).then(|| (avail_now as f64 / rate, rate))
+    (rate > 0.0).then_some((avail_now as f64 / rate, rate))
 }
 
 struct Ctx<'a> {
