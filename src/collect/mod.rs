@@ -373,7 +373,7 @@ impl Collector {
                     write_iops: d.writes.saturating_sub(p.writes) as f64 / dt,
                     util_pct: (d.io_ms.saturating_sub(p.io_ms) as f64 / (dt * 1000.0) * 100.0)
                         .min(100.0),
-                    await_ms: (ios > 0).then(|| wait_ms as f64 / ios as f64),
+                    await_ms: (ios > 0).then_some(wait_ms as f64 / ios as f64),
                     stacked: m.is_some_and(|m| m.stacked),
                 });
             }
